@@ -7,6 +7,10 @@
 #### [Рустамов Ровшен]()
 #### [Чижиков Михаил Алексеевич]()
 ## Тема 8
+### Git рисунок
+![](https://github.com/SYRRUS-Ali/Project_Echoserve/blob/main/git.drawio.png)
+### диаграмма класса: 
+https://github.com/SYRRUS-Ali/Project_Echoserve/blob/main/Diagram_class.drawio.png
 ### USECASE диаграмма : 
 ![](https://github.com/SYRRUS-Ali/Project_Echoserve/blob/main/USECASE%20Diagram.drawio.png)
 
@@ -48,4 +52,7 @@
 ## Ход работы: 
 #### 15.03-22.03
 ####  1. [Махмуд Али Айманович "GitHub"](https://github.com/SYRRUS-Ali/Project_Echoserve)
+####  2  [Махмуд Али Айманович " диаграмма класса"](https://github.com/SYRRUS-Ali/Project_Echoserve/blob/main/Diagram_class.drawio.png)
 ####  2. [Мехрез Мохамад "WIKI"](https://github.com/SYRRUS-Ali/Project_Echoserve/wiki)
+####  3. [Мехрез Мохамад "USECASE"](https://github.com/SYRRUS-Ali/Project_Echoserve/blob/main/USECASE%20Diagram.drawio.png)
+

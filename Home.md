@@ -7,6 +7,10 @@
 #### [Рустамов Ровшен]()
 #### [Чижиков Михаил Алексеевич]()
 ## Тема 8
+### USECASE диаграмма : 
+![](https://github.com/SYRRUS-Ali/Project_Echoserve/blob/main/USECASE%20Diagram.drawio.png)
+
+
 ## задачи:
 ### [Махмуд Али Айманович:](https://github.com/SYRRUS-Ali) 
 ##### -структура git описание и картинка созданы ветки.

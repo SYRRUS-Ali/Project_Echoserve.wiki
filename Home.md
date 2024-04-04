@@ -10,7 +10,7 @@
 ### Git рисунок
 ![](https://github.com/SYRRUS-Ali/Project_Echoserve/blob/main/git.drawio.png)
 ### диаграмма класса: 
-https://github.com/SYRRUS-Ali/Project_Echoserve/blob/main/Diagram_class.drawio.png
+![](https://github.com/SYRRUS-Ali/Project_Echoserve/blob/main/Diagram_class.drawio.png)
 ### USECASE диаграмма : 
 ![](https://github.com/SYRRUS-Ali/Project_Echoserve/blob/main/USECASE%20Diagram.drawio.png)
 

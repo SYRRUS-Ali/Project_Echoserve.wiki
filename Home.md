@@ -57,4 +57,4 @@
 #### 22/03-05/04
 ####  3. [Мехрез Мохамад "USECASE"](https://github.com/SYRRUS-Ali/Project_Echoserve/blob/main/USECASE%20Diagram.drawio.png)
 #### 15/05-22/05
-####  3. [Мехрез Мохамад "Server"](https://github.com/SYRRUS-Ali/Project_Echoserve/tree/Mehrez_Files/SERVER_01)
+####  1. [Мехрез Мохамад "Server"](https://github.com/SYRRUS-Ali/Project_Echoserve/tree/Mehrez_Files/SERVER_01)
